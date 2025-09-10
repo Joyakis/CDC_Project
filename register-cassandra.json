@@ -1,0 +1,23 @@
+{
+  "name": "cassandra-sink",
+  "config": {
+    "connector.class": "com.datastax.oss.kafka.sink.CassandraSinkConnector",
+    "tasks.max": "1",
+    "topics": "dbz.public.prices,dbz.public.klines,dbz.public.order_book,dbz.public.ticker_24hr,dbz.public.trades",
+    "contactPoints": "cassandra",
+    "loadBalancing.localDc": "datacenter1",
+
+    "topic.dbz.public.prices.crypto.prices.mapping": "symbol=value.symbol, price=value.price, event_time=value.event_time",
+
+    "topic.dbz.public.klines.crypto.klines.mapping": "symbol=value.symbol, open_time=value.open_time, close_price=value.close_price, close_time=value.close_time, event_time=value.event_time, high_price=value.highPrice, low_price=value.lowPrice, open_price=value.openPrice, volume=value.volume",
+
+    "topic.dbz.public.order_book.crypto.order_book.mapping": "symbol=value.symbol, event_time=value.event_time, side=value.side, price=value.price, qty=value.qty",
+
+    "topic.dbz.public.ticker_24hr.crypto.ticker_24hr.mapping": "symbol=value.symbol, event_time=value.event_time, high_price=value.highPrice, last_price=value.lastPrice, low_price=value.lowPrice, price_change_percent=value.priceChangePercent, volume=value.volume",
+
+    "topic.dbz.public.trades.crypto.trades.mapping": "id=value.id, price=value.price, qty=value.qty, quoteqty=value.quoteQty, time=value.time, isbuyermaker=value.isBuyerMaker, isbestmatch=value.isBestMatch, event_time=value.event_time",
+
+    "transforms": "unwrap",
+    "transforms.unwrap.type": "io.debezium.transforms.ExtractNewRecordState"
+  }
+}
