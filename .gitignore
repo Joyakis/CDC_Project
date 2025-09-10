@@ -1,0 +1,16 @@
+# Ignore Python virtual environments
+venv/
+dvenv/
+env/
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore IDE/project files
+.vscode/
+.idea/
+
+# Ignore plugins/jars if you don’t want them in git
+plugins/
