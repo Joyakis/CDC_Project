@@ -5,7 +5,7 @@ The pipeline continuously captures database changes (inserts, updates, deletes) 
 
 ---
 
-## 🚀 Features
+##  Features
 - Tracks changes in PostgreSQL tables in real time.  
 - Uses **Debezium** for CDC (Change Data Capture).  
 - Streams changes through **Kafka topics**.  
@@ -15,7 +15,7 @@ The pipeline continuously captures database changes (inserts, updates, deletes) 
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - **Ubuntu** – development environment  
 - **PostgreSQL** – source database  
 - **Debezium** – CDC engine to capture DB changes  
@@ -26,7 +26,7 @@ The pipeline continuously captures database changes (inserts, updates, deletes) 
 
 ---
 
-## ⚙️ Setup
+##  Setup
 
 1. **Clone the repo**:
    ```bash
@@ -35,13 +35,13 @@ The pipeline continuously captures database changes (inserts, updates, deletes) 
    ```
 
 2. **Set environment variables** in a `.env` file:
-   ```bash
-  DB_NAME=yourdbname
-  DB_USER=username
-  DB_PASSWORD=password
-  DB_HOST=yourhost
-  DB_PORT=port
-   
+   ```
+
+   DB_NAME=yourdbname
+   DB_USER=username
+   DB_PASSWORD=password
+   DB_HOST=yourhost
+   DB_PORT=port
    ```
 
    > ⚠️ The `.env` file is **not committed** for security reasons.
@@ -64,7 +64,7 @@ The pipeline continuously captures database changes (inserts, updates, deletes) 
 
 ---
 
-## 📊 Example Use Cases
+##  Example Use Cases
 - Real-time analytics dashboards  
 - Replicating data from PostgreSQL into Cassandra  
 - Auditing and change-tracking  
@@ -72,7 +72,7 @@ The pipeline continuously captures database changes (inserts, updates, deletes) 
 
 ---
 
-## 🖼️ Architecture
+## 🖼 Architecture
 
 ```mermaid
 flowchart LR
@@ -96,7 +96,4 @@ flowchart LR
 
 ---
 
-## 📌 Next Steps
-- Build custom consumers for data processing.  
-- Automate pipeline deployment with CI/CD.  
-- Extend to multiple source & sink systems.  
+
