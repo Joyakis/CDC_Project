@@ -11,8 +11,10 @@ __pycache__/
 # Ignore IDE/project files
 .vscode/
 .idea/
+.env
 
 # Ignore plugins/jars if you don’t want them in git
 *.jar
 plugins/
 
+.env
