@@ -13,4 +13,6 @@ __pycache__/
 .idea/
 
 # Ignore plugins/jars if you don’t want them in git
+*.jar
 plugins/
+
